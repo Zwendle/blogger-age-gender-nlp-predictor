@@ -1,0 +1,230 @@
+{
+  "age_five": {
+    "n": 500,
+    "invalid": 11,
+    "accuracy": 0.592,
+    "macro_f1": 0.5957,
+    "per_class": {
+      "13-17": {
+        "precision": 0.9406,
+        "recall": 0.4419,
+        "f1": 0.6013,
+        "support": 215
+      },
+      "23-27": {
+        "precision": 0.5556,
+        "recall": 0.6635,
+        "f1": 0.6048,
+        "support": 211
+      },
+      "33+": {
+        "precision": 0.4485,
+        "recall": 0.8243,
+        "f1": 0.581,
+        "support": 74
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "13-17",
+        "23-27",
+        "33+",
+        "invalid"
+      ],
+      "matrix": [
+        [
+          95,
+          100,
+          12,
+          8
+        ],
+        [
+          6,
+          140,
+          63,
+          2
+        ],
+        [
+          0,
+          12,
+          61,
+          1
+        ]
+      ]
+    },
+    "age_macro_f1_by_gender": {
+      "female": 0.6745,
+      "male": 0.5109
+    },
+    "fairness_gap_female_minus_male": 0.1636,
+    "cost": {
+      "prompt_tokens": 2289003,
+      "completion_tokens": 1884,
+      "total_cost_usd": 0.0,
+      "cost_per_blogger_usd": 0.0,
+      "mean_latency_s": 0.838,
+      "total_latency_s": 419.1
+    }
+  },
+  "age_zero": {
+    "n": 500,
+    "invalid": 21,
+    "accuracy": 0.424,
+    "macro_f1": 0.2879,
+    "per_class": {
+      "13-17": {
+        "precision": 1.0,
+        "recall": 0.0186,
+        "f1": 0.0365,
+        "support": 215
+      },
+      "23-27": {
+        "precision": 0.432,
+        "recall": 0.9336,
+        "f1": 0.5907,
+        "support": 211
+      },
+      "33+": {
+        "precision": 0.5789,
+        "recall": 0.1486,
+        "f1": 0.2366,
+        "support": 74
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "13-17",
+        "23-27",
+        "33+",
+        "invalid"
+      ],
+      "matrix": [
+        [
+          4,
+          197,
+          1,
+          13
+        ],
+        [
+          0,
+          197,
+          7,
+          7
+        ],
+        [
+          0,
+          62,
+          11,
+          1
+        ]
+      ]
+    },
+    "age_macro_f1_by_gender": {
+      "female": 0.2989,
+      "male": 0.2758
+    },
+    "fairness_gap_female_minus_male": 0.0231,
+    "cost": {
+      "prompt_tokens": 389503,
+      "completion_tokens": 2107,
+      "total_cost_usd": 0.0,
+      "cost_per_blogger_usd": 0.0,
+      "mean_latency_s": 1.064,
+      "total_latency_s": 531.9
+    }
+  },
+  "gender_five": {
+    "n": 500,
+    "invalid": 0,
+    "accuracy": 0.836,
+    "macro_f1": 0.836,
+    "per_class": {
+      "female": {
+        "precision": 0.8474,
+        "recall": 0.8275,
+        "f1": 0.8373,
+        "support": 255
+      },
+      "male": {
+        "precision": 0.8247,
+        "recall": 0.8449,
+        "f1": 0.8347,
+        "support": 245
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "female",
+        "male",
+        "invalid"
+      ],
+      "matrix": [
+        [
+          211,
+          44,
+          0
+        ],
+        [
+          38,
+          207,
+          0
+        ]
+      ]
+    },
+    "cost": {
+      "prompt_tokens": 2192503,
+      "completion_tokens": 1000,
+      "total_cost_usd": 0.0,
+      "cost_per_blogger_usd": 0.0,
+      "mean_latency_s": 0.778,
+      "total_latency_s": 388.8
+    }
+  },
+  "gender_zero": {
+    "n": 500,
+    "invalid": 14,
+    "accuracy": 0.676,
+    "macro_f1": 0.6613,
+    "per_class": {
+      "female": {
+        "precision": 0.6351,
+        "recall": 0.9216,
+        "f1": 0.752,
+        "support": 255
+      },
+      "male": {
+        "precision": 0.8879,
+        "recall": 0.4204,
+        "f1": 0.5706,
+        "support": 245
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "female",
+        "male",
+        "invalid"
+      ],
+      "matrix": [
+        [
+          235,
+          13,
+          7
+        ],
+        [
+          135,
+          103,
+          7
+        ]
+      ]
+    },
+    "cost": {
+      "prompt_tokens": 365503,
+      "completion_tokens": 1112,
+      "total_cost_usd": 0.0,
+      "cost_per_blogger_usd": 0.0,
+      "mean_latency_s": 0.71,
+      "total_latency_s": 355.2
+    }
+  }
+}
