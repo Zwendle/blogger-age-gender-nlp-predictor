@@ -71,6 +71,11 @@ class OpenAIClient:
                 return (resp.choices[0].message.content,
                         usage.prompt_tokens, usage.completion_tokens)
             except Exception as err:  # rate limits, timeouts, server errors
+                if getattr(err, "code", None) == "insufficient_quota":
+                    # Out of credits: retrying can't help, so stop with a clear message.
+                    raise SystemExit("OpenAI account has no credits left. Add credits at "
+                                     "https://platform.openai.com/settings/organization/billing "
+                                     "and rerun; finished bloggers are kept.") from err
                 if attempt == self.max_retries - 1:
                     raise
                 wait = 2 ** attempt
