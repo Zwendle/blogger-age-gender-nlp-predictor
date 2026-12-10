@@ -4,7 +4,7 @@ This folder predicts each blogger's age group (13-17, 23-27, 33+) and gender by 
 
 ## Quickest way: Colab (free, no API key)
 
-Open [`run_colab.ipynb` in Colab](https://colab.research.google.com/github/Zwendle/blogger-age-gender-nlp-predictor/blob/isha/llm-prompting/llm/run_colab.ipynb). Choose *Runtime → Change runtime type → T4 GPU*, then *Runtime → Run all*. It installs Ollama, downloads the model, runs a 20-blogger pilot and all four experiments (about 1 to 2 hours), scores them and downloads the results. Logs are saved to your Google Drive as they arrive, so after a disconnect you just run it again.
+Open [`run_colab.ipynb` in Colab](https://colab.research.google.com/github/Zwendle/blogger-age-gender-nlp-predictor/blob/main/llm/run_colab.ipynb). Choose *Runtime → Change runtime type → T4 GPU*, then *Runtime → Run all*. It installs Ollama, downloads the model, runs a 20-blogger pilot and all four experiments (about 1 to 2 hours), scores them and downloads the results. Logs are saved to your Google Drive as they arrive, so after a disconnect you just run it again.
 
 ## Running locally
 
