@@ -218,3 +218,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# LLM dry-run output (fake replies, never results)
+llm/results/dry-run/

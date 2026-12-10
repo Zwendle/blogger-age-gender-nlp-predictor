@@ -1,0 +1,6 @@
+{
+  "model": "llama3.1:8b",
+  "gpu": "Tesla T4",
+  "ollama": "ollama version is 0.40.21",
+  "context_length": 16384
+}
