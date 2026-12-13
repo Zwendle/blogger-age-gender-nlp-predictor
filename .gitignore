@@ -221,3 +221,6 @@ __marimo__/
 
 # LLM dry-run output (fake replies, never results)
 llm/results/dry-run/
+
+# Tokenization cache for model.ipynb
+cache/

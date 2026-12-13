@@ -1,0 +1,33 @@
+{
+  "headline_model": "lr_tfidf_balanced",
+  "split": "llm/data/split.csv",
+  "train_bloggers": 15456,
+  "dev_bloggers": 1932,
+  "test_bloggers": 1932,
+  "excerpts": "llm/data/llm_sample.csv",
+  "vocabulary": {
+    "terms": 50000,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_authors": 20,
+    "max_author_share": 0.25,
+    "terms_dropped_from_unfiltered": 737
+  },
+  "tfidf": "sublinear tf, L2 norm",
+  "selection": "hyperparameters chosen by dev macro-F1",
+  "hardware": {
+    "cpu": "Apple M4",
+    "cores": 10,
+    "gpu": null,
+    "platform": "macOS-15.3-arm64-arm-64bit-Mach-O"
+  },
+  "versions": {
+    "python": "3.14.3",
+    "scikit-learn": "1.9.1",
+    "nltk": "3.10.4",
+    "numpy": "2.5.3",
+    "pandas": "2.3.3"
+  }
+}
