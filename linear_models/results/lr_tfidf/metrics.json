@@ -1,0 +1,220 @@
+{
+  "age_full": {
+    "n": 1932,
+    "invalid": 0,
+    "accuracy": 0.8411,
+    "macro_f1": 0.7941,
+    "per_class": {
+      "13-17": {
+        "precision": 0.9263,
+        "recall": 0.9095,
+        "f1": 0.9178,
+        "support": 829
+      },
+      "23-27": {
+        "precision": 0.7928,
+        "recall": 0.8687,
+        "f1": 0.829,
+        "support": 815
+      },
+      "33+": {
+        "precision": 0.7244,
+        "recall": 0.566,
+        "f1": 0.6355,
+        "support": 288
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "13-17",
+        "23-27",
+        "33+"
+      ],
+      "matrix": [
+        [
+          754,
+          66,
+          9
+        ],
+        [
+          54,
+          708,
+          53
+        ],
+        [
+          6,
+          119,
+          163
+        ]
+      ]
+    },
+    "age_macro_f1_by_gender": {
+      "female": 0.8117,
+      "male": 0.7746
+    },
+    "fairness_gap_female_minus_male": 0.0371,
+    "hyperparameters": {
+      "C": 100.0,
+      "class_weight": null
+    },
+    "cost": {
+      "fit_s": 20.698,
+      "predict_s": 0.0209,
+      "total_cost_usd": 0.0
+    }
+  },
+  "age_excerpts": {
+    "n": 500,
+    "invalid": 0,
+    "accuracy": 0.756,
+    "macro_f1": 0.6919,
+    "per_class": {
+      "13-17": {
+        "precision": 0.8356,
+        "recall": 0.8744,
+        "f1": 0.8545,
+        "support": 215
+      },
+      "23-27": {
+        "precision": 0.7315,
+        "recall": 0.7488,
+        "f1": 0.74,
+        "support": 211
+      },
+      "33+": {
+        "precision": 0.5424,
+        "recall": 0.4324,
+        "f1": 0.4812,
+        "support": 74
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "13-17",
+        "23-27",
+        "33+"
+      ],
+      "matrix": [
+        [
+          188,
+          23,
+          4
+        ],
+        [
+          30,
+          158,
+          23
+        ],
+        [
+          7,
+          35,
+          32
+        ]
+      ]
+    },
+    "age_macro_f1_by_gender": {
+      "female": 0.714,
+      "male": 0.669
+    },
+    "fairness_gap_female_minus_male": 0.0449,
+    "hyperparameters": {
+      "C": 100.0,
+      "class_weight": null
+    },
+    "cost": {
+      "fit_s": 20.698,
+      "predict_s": 0.0011,
+      "total_cost_usd": 0.0
+    }
+  },
+  "gender_full": {
+    "n": 1932,
+    "invalid": 0,
+    "accuracy": 0.8333,
+    "macro_f1": 0.8333,
+    "per_class": {
+      "female": {
+        "precision": 0.8418,
+        "recall": 0.8281,
+        "f1": 0.8349,
+        "support": 983
+      },
+      "male": {
+        "precision": 0.8249,
+        "recall": 0.8388,
+        "f1": 0.8318,
+        "support": 949
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "female",
+        "male"
+      ],
+      "matrix": [
+        [
+          814,
+          169
+        ],
+        [
+          153,
+          796
+        ]
+      ]
+    },
+    "hyperparameters": {
+      "C": 3.0,
+      "class_weight": null
+    },
+    "cost": {
+      "fit_s": 1.964,
+      "predict_s": 0.0062,
+      "total_cost_usd": 0.0
+    }
+  },
+  "gender_excerpts": {
+    "n": 500,
+    "invalid": 0,
+    "accuracy": 0.792,
+    "macro_f1": 0.792,
+    "per_class": {
+      "female": {
+        "precision": 0.8008,
+        "recall": 0.7882,
+        "f1": 0.7945,
+        "support": 255
+      },
+      "male": {
+        "precision": 0.7831,
+        "recall": 0.7959,
+        "f1": 0.7895,
+        "support": 245
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "female",
+        "male"
+      ],
+      "matrix": [
+        [
+          201,
+          54
+        ],
+        [
+          50,
+          195
+        ]
+      ]
+    },
+    "hyperparameters": {
+      "C": 3.0,
+      "class_weight": null
+    },
+    "cost": {
+      "fit_s": 1.964,
+      "predict_s": 0.0003,
+      "total_cost_usd": 0.0
+    }
+  }
+}
