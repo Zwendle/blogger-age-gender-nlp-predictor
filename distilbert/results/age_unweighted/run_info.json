@@ -1,0 +1,43 @@
+{
+  "model": "distilbert-base-uncased",
+  "task": "age",
+  "setting": "unweighted",
+  "k": 3,
+  "val_cap": 10,
+  "epochs": 3,
+  "lr": 2e-05,
+  "batch_size": 16,
+  "seed": 42,
+  "device": "cuda",
+  "gpu": "Tesla T4",
+  "chunks": {
+    "train": 43410,
+    "val": 12323,
+    "test": 37552
+  },
+  "class_weights": null,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.707,
+      "val_macro_f1": 0.6767,
+      "elapsed_s": 607
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.509,
+      "val_macro_f1": 0.7511,
+      "elapsed_s": 1237
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.3611,
+      "val_macro_f1": 0.755,
+      "elapsed_s": 1871
+    }
+  ],
+  "best_epoch": 3,
+  "train_seconds": 1880,
+  "test_inference_seconds": 143.5,
+  "test_bloggers": 1932
+}

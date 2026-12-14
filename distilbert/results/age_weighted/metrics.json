@@ -1,0 +1,61 @@
+{
+  "age_weighted": {
+    "n": 1932,
+    "invalid": 0,
+    "accuracy": 0.8313,
+    "macro_f1": 0.7942,
+    "per_class": {
+      "13-17": {
+        "precision": 0.9191,
+        "recall": 0.9047,
+        "f1": 0.9119,
+        "support": 829
+      },
+      "23-27": {
+        "precision": 0.7957,
+        "recall": 0.8221,
+        "f1": 0.8087,
+        "support": 815
+      },
+      "33+": {
+        "precision": 0.6788,
+        "recall": 0.6458,
+        "f1": 0.6619,
+        "support": 288
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "13-17",
+        "23-27",
+        "33+",
+        "invalid"
+      ],
+      "matrix": [
+        [
+          750,
+          74,
+          5,
+          0
+        ],
+        [
+          62,
+          670,
+          83,
+          0
+        ],
+        [
+          4,
+          98,
+          186,
+          0
+        ]
+      ]
+    },
+    "age_macro_f1_by_gender": {
+      "female": 0.8144,
+      "male": 0.7722
+    },
+    "fairness_gap_female_minus_male": 0.0422
+  }
+}
